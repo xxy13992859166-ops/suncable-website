@@ -6,7 +6,7 @@
 - Primary language: English. Chinese section: https://xxy13992859166-ops.github.io/suncable-website/zh/
 - Page index for crawlers: https://xxy13992859166-ops.github.io/suncable-website/sitemap.xml
 - Human-readable index of every page: https://xxy13992859166-ops.github.io/suncable-website/site-map.html
-- Last reviewed: 2026-11-19
+- Last reviewed: 2026-11-26
 
 Every statement below is taken from the linked page. Product pages state standard, rated
 voltage, conductor, insulation and certification; price and lead time are answered per
@@ -40,6 +40,10 @@ project through the quote page.
 - [Solar Cable Certification Guide](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-certification-guide.html): TUV Rheinland, UL Listed, CE, SABS, SONCAP and KEBS explained.
 - [Request a Quote](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-request-quote.html): send a specification and get a reply.
 - [Order Free Samples](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-sample-order.html): PV1-F and H1Z2Z2-K samples to test before bulk ordering.
+- [Solar Cable Exporter China](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-exporter-china.html): TUV and UL certified PV1-F, H1Z2Z2-K and MC4, factory-direct, 50+ export markets.
+- [Become a Distributor](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-distributor.html): authorised reseller programme - wholesale pricing, TUV and UL certified PV cable, MC4 and marketing support.
+- [Solar Cable Exporter to Africa](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-exporter-africa.html): TUV and UL certified PV cable supplied to South Africa, Nigeria, Kenya and Ghana, factory-direct.
+- [Lead Time and Delivery](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-lead-time.html): production lead times and worldwide shipping; standard orders ship in 7-15 days, express option for urgent projects.
 
 ## Knowledge centre
 
@@ -50,13 +54,19 @@ project through the quote page.
 - [PV Cable Standards: IEC 62930, EN 50618, UL 4703](https://xxy13992859166-ops.github.io/suncable-website/blog-solar-cable-standards-iec-tuv-ul.html): how the standards differ.
 - [Solar Cable Installation Guide](https://xxy13992859166-ops.github.io/suncable-website/blog-solar-cable-installation.html): sizing and routing.
 - [Solar Cable Manufacturer in China](https://xxy13992859166-ops.github.io/suncable-website/blog-solar-cable-manufacturer-china.html): what to look for in a Chinese PV cable manufacturer.
+- [PV Cable vs Electrical Cable](https://xxy13992859166-ops.github.io/suncable-website/pv-cable-vs-electrical-cable-difference.html): why regular electrical cable must not be used for solar installations - insulation, UV and temperature ratings.
 
 ## Country supply pages
 
 One static page per market, named `/<country>.html`; each covers the certificates that
 market asks for and the cable types supplied there.
 
-- [Kenya](https://xxy13992859166-ops.github.io/suncable-website/kenya.html), [Nigeria](https://xxy13992859166-ops.github.io/suncable-website/nigeria.html), [South Africa](https://xxy13992859166-ops.github.io/suncable-website/southafrica.html), [UAE](https://xxy13992859166-ops.github.io/suncable-website/uae.html), [Saudi Arabia](https://xxy13992859166-ops.github.io/suncable-website/saudiarabia.html), [India](https://xxy13992859166-ops.github.io/suncable-website/india.html), [Germany](https://xxy13992859166-ops.github.io/suncable-website/germany.html), [USA](https://xxy13992859166-ops.github.io/suncable-website/usa.html). The full list is in the sitemap.
+- [Kenya](https://xxy13992859166-ops.github.io/suncable-website/kenya.html), [Nigeria](https://xxy13992859166-ops.github.io/suncable-website/nigeria.html), [South Africa](https://xxy13992859166-ops.github.io/suncable-website/southafrica.html), [UAE](https://xxy13992859166-ops.github.io/suncable-website/uae.html), [Saudi Arabia](https://xxy13992859166-ops.github.io/suncable-website/saudiarabia.html), [India](https://xxy13992859166-ops.github.io/suncable-website/india.html), [Germany](https://xxy13992859166-ops.github.io/suncable-website/germany.html), [USA](https://xxy13992859166-ops.github.io/suncable-website/usa.html), [Australia](https://xxy13992859166-ops.github.io/suncable-website/australia.html). The full list is in the sitemap.
+
+Destination pages for EPC and distributor buyers, each naming the cable types and the
+certificate the market asks for:
+
+- [India destination page](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-for-india.html), [Kenya destination page](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-for-kenya.html), [Nigeria destination page](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-for-nigeria.html), [Saudi Arabia destination page](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-for-saudi-arabia.html), [South Africa destination page](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-for-south-africa.html), [UAE destination page](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-for-uae.html), [India manufacturer page](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-manufacturer-india.html), [Middle East supplier page](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-supplier-middle-east.html).
 
 ## Chinese
 
