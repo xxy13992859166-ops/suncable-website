@@ -6,7 +6,7 @@
 - Primary language: English. Chinese section: https://xxy13992859166-ops.github.io/suncable-website/zh/
 - Page index for crawlers: https://xxy13992859166-ops.github.io/suncable-website/sitemap.xml
 - Human-readable index of every page: https://xxy13992859166-ops.github.io/suncable-website/site-map.html
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-12-10
 
 Every statement below is taken from the linked page. Product pages state standard, rated
 voltage, conductor, insulation and certification; price and lead time are answered per
