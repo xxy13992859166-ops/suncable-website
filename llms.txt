@@ -6,7 +6,7 @@
 - Primary language: English. Chinese section: https://xxy13992859166-ops.github.io/suncable-website/zh/
 - Page index for crawlers: https://xxy13992859166-ops.github.io/suncable-website/sitemap.xml
 - Human-readable index of every page: https://xxy13992859166-ops.github.io/suncable-website/site-map.html
-- Last reviewed: 2026-12-10
+- Last reviewed: 2026-12-17
 
 Every statement below is taken from the linked page. Product pages state standard, rated
 voltage, conductor, insulation and certification; price and lead time are answered per
@@ -27,6 +27,7 @@ project through the quote page.
 - [About JunlinChicheng](https://xxy13992859166-ops.github.io/suncable-website/about.html): manufacturer profile, certifications and quality control.
 - [FAQ](https://xxy13992859166-ops.github.io/suncable-website/faq.html): answers on specifications, TUV/UL certification, lead time and custom manufacturing.
 - [Solar Cable FAQ (extended)](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-faq-extended.html): longer question-and-answer guide about PV cables.
+- [Solar Cable FAQ](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-faq.html): question-and-answer page on PV1-F vs H1Z2Z2-K, cable sizes, custom colors, certifications, warranty, quotes and minimum order quantity.
 - [Contact](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-contact.html): quotes and technical support channel.
 - [Export Markets](https://xxy13992859166-ops.github.io/suncable-website/export-markets.html): which certificate each region asks for (TUV, UL, CE, SABS, SONCAP, SASO).
 - [Project Cases](https://xxy13992859166-ops.github.io/suncable-website/solar-cable-case-studies.html): installation gallery by market.
